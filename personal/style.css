@@ -1,0 +1,55 @@
+/* ========= name="general" =========== */
+
+body	{
+	font-size        : medium;  
+	color            : black;
+/*	background-color : #ddddee; */
+/*	background-color : #cfcfff; */
+/*	background-color : #ffe9d9; */
+/*	background-color : #efe0e0; */
+/*	background-color : #f0eaea; */
+	background-color : #f3f3f3; 
+/*	background-color : #ffffff; */
+}
+
+/* ========= name="anchor" ============ */
+
+a:link { color:#333399; text-decoration  : none;}
+a:visited { color:#aa5555; text-decoration  : none;}
+
+/* a:hover { background:#ddddcf; color:#ee5555; text-decoration  : none;} */
+a:hover { background:pink; color:purple; text-decoration  : none;}  
+/* a:hover { background:yellow; color:red; text-decoration  : none;}  */
+a:active { background:yellow; color:red; text-decoration  : none;}
+
+/* ============ name="Table" ============ */
+
+table	{
+	/* double outset inset ridge groove */
+/*	font-family: "Raavi";*/
+	border:0 ridge #cccccc;
+	font-size        : medium;
+	hight : 3em
+}
+
+table,th,td  {
+	font-size        : medium;
+/*	font-family: "Modern";*/
+/*	border : 1px solid #999999;  */
+	padding-top     : 3px;
+        padding-bottom  : 3px;
+	hight : 3em
+}
+
+input.iclass{
+border-width:1px 1px 1px 1px;
+}
+
+.button-outline {
+  border-width : medium;
+  background-color: #0a5d8a;
+  width: 200px;
+  height: 100px;
+  color: #FFFFFF;
+  font-size: 24px;  
+}
